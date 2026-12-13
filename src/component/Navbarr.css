@@ -1,0 +1,14 @@
+#navi {
+  border: 1px solid black;
+  margin: 10px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: lightblue;
+}
+
+#navi a {
+  text-decoration: none;
+  color: black;
+}
